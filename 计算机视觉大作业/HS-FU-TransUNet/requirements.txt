@@ -1,0 +1,13 @@
+python                     3.10.0
+numpy                      2.2.6
+tensorboard                2.20.0
+tensorboardx               2.6.4
+ml-collections             1.1.0
+medpy                      0.5.2
+SimpleITK                  2.5.3
+scipy                      1.15.3
+h5py                       3.15.1
+torch                      2.8.0  cu128
+torchaudio                 2.8.0  cu128
+torchvision                0.23.0 cu128
+tqdm                       4.67.1

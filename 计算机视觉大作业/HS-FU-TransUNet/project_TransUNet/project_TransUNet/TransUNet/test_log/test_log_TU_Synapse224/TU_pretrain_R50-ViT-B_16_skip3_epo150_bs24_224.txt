@@ -1,0 +1,50 @@
+[19:31:41.655] Namespace(volume_path='../data/Synapse/test_vol_h5', dataset='Synapse', num_classes=9, list_dir='./lists/lists_Synapse', max_iterations=20000, max_epochs=150, batch_size=24, img_size=224, is_savenii=True, n_skip=3, vit_name='R50-ViT-B_16', test_save_dir='../predictions', deterministic=1, base_lr=0.01, seed=1234, vit_patches_size=16, Dataset=<class 'datasets.dataset_synapse.Synapse_dataset'>, z_spacing=1, is_pretrain=True, exp='TU_Synapse224')
+[19:31:41.656] TU_pretrain_R50-ViT-B_16_skip3_epo150_bs24_224
+[19:31:41.657] 12 test iterations per epoch
+[19:33:12.441] idx 0 case case0008 mean_dice 0.630085 mean_hd95 16.296158
+[19:34:05.562] idx 1 case case0022 mean_dice 0.913570 mean_hd95 1.866025
+[19:35:04.026] idx 2 case case0038 mean_dice 0.783299 mean_hd95 28.579099
+[19:36:58.954] idx 3 case case0036 mean_dice 0.818905 mean_hd95 14.755748
+[19:38:26.646] idx 4 case case0032 mean_dice 0.822565 mean_hd95 14.122080
+[19:39:48.479] idx 5 case case0002 mean_dice 0.878880 mean_hd95 3.788812
+[19:40:49.207] idx 6 case case0029 mean_dice 0.644238 mean_hd95 42.808430
+[19:42:53.052] idx 7 case case0003 mean_dice 0.616868 mean_hd95 116.022716
+[19:44:24.734] idx 8 case case0001 mean_dice 0.745959 mean_hd95 40.658396
+[19:45:43.193] idx 9 case case0004 mean_dice 0.769534 mean_hd95 30.645832
+[19:46:33.021] idx 10 case case0025 mean_dice 0.776101 mean_hd95 45.313855
+[19:47:20.117] idx 11 case case0035 mean_dice 0.891003 mean_hd95 3.581242
+[19:47:20.466] Mean class 1 mean_dice 0.873665 mean_hd95 10.427245
+[19:47:20.466] Mean class 2 mean_dice 0.622059 mean_hd95 35.471987
+[19:47:20.466] Mean class 3 mean_dice 0.791235 mean_hd95 44.975219
+[19:47:20.466] Mean class 4 mean_dice 0.769741 mean_hd95 48.082754
+[19:47:20.466] Mean class 5 mean_dice 0.946962 mean_hd95 33.319732
+[19:47:20.466] Mean class 6 mean_dice 0.564222 mean_hd95 13.344767
+[19:47:20.466] Mean class 7 mean_dice 0.858551 mean_hd95 37.097597
+[19:47:20.466] Mean class 8 mean_dice 0.767570 mean_hd95 16.239627
+[19:47:20.466] Testing performance in best val model: mean_dice : 0.774251 mean_hd95 : 29.869866
+
+
+[15:16:14.228] Namespace(volume_path='../data/Synapse/test_vol_h5', dataset='Synapse', num_classes=9, list_dir='./lists/lists_Synapse', max_iterations=20000, max_epochs=150, batch_size=24, img_size=224, is_savenii=True, n_skip=3, vit_name='R50-ViT-B_16', test_save_dir='../predictions', deterministic=1, base_lr=0.01, seed=1234, vit_patches_size=16, Dataset=<class 'datasets.dataset_synapse.Synapse_dataset'>, z_spacing=1, is_pretrain=True, exp='TU_Synapse224')
+[15:16:14.228] TU_pretrain_R50-ViT-B_16_skip3_epo150_bs24_224
+[15:16:14.229] 12 test iterations per epoch
+[15:17:40.899] idx 0 case case0008 mean_dice 0.659925 mean_hd95 11.260163
+[15:18:32.729] idx 1 case case0022 mean_dice 0.906703 mean_hd95 8.394940
+[15:19:29.466] idx 2 case case0038 mean_dice 0.809123 mean_hd95 26.305443
+[15:21:20.071] idx 3 case case0036 mean_dice 0.838167 mean_hd95 8.364803
+[15:22:43.455] idx 4 case case0032 mean_dice 0.858884 mean_hd95 10.258128
+[15:24:01.932] idx 5 case case0002 mean_dice 0.851344 mean_hd95 19.592516
+[15:24:56.399] idx 6 case case0029 mean_dice 0.637699 mean_hd95 60.335160
+[15:26:53.219] idx 7 case case0003 mean_dice 0.714470 mean_hd95 115.372326
+[15:28:18.278] idx 8 case case0001 mean_dice 0.769677 mean_hd95 33.846764
+[15:29:37.462] idx 9 case case0004 mean_dice 0.723719 mean_hd95 35.051540
+[15:30:24.913] idx 10 case case0025 mean_dice 0.840701 mean_hd95 43.668782
+[15:31:10.263] idx 11 case case0035 mean_dice 0.893339 mean_hd95 2.953476
+[15:31:10.619] Mean class 1 mean_dice 0.871644 mean_hd95 16.851377
+[15:31:10.619] Mean class 2 mean_dice 0.629082 mean_hd95 45.507384
+[15:31:10.619] Mean class 3 mean_dice 0.810981 mean_hd95 52.633577
+[15:31:10.620] Mean class 4 mean_dice 0.763155 mean_hd95 49.290024
+[15:31:10.620] Mean class 5 mean_dice 0.950764 mean_hd95 20.861529
+[15:31:10.620] Mean class 6 mean_dice 0.591943 mean_hd95 12.406548
+[15:31:10.620] Mean class 7 mean_dice 0.893182 mean_hd95 35.074901
+[15:31:10.620] Mean class 8 mean_dice 0.825083 mean_hd95 17.644021
+[15:31:10.620] Testing performance in best val model: mean_dice : 0.791979 mean_hd95 : 31.283670
